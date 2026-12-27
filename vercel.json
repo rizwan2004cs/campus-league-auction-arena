@@ -10,5 +10,18 @@
       "path": "/api/cron/keep-alive",
       "schedule": "0 6 */3 * *"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "campus-league-auction-arena.vercel.app"
+        }
+      ],
+      "destination": "https://cpl.mohammad-rizwan.com/:path*",
+      "permanent": true
+    }
   ]
 }

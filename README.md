@@ -7,7 +7,7 @@ A live, IPL-style player auction for a college cricket league. The organiser run
 - **Telugu commentary**: every sold, unsold, released or corrected player gets an AI one-liner, pushed to every phone
 - **Players and teams**: add players with photos, set purses and squad limits
 
-Live: https://campus-league-auction-arena.vercel.app
+Live: https://cpl.mohammad-rizwan.com
 
 **Stack**: Vite, React, TypeScript, Tailwind · Supabase (Postgres, Auth, Storage, Realtime) · Vercel (hosting, serverless functions, cron) · Groq (commentary)
 
