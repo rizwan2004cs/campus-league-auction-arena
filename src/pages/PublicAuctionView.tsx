@@ -1,3 +1,4 @@
+import CreatorCredit from '@/components/CreatorCredit';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
@@ -311,6 +312,7 @@ const PublicAuctionView = () => {
           </TabsContent>
         </Tabs>
       </div>
+      <CreatorCredit className="mt-10 pb-6 text-center text-soft" />
     </div>
   );
 };

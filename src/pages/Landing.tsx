@@ -10,6 +10,7 @@ import type { Team } from '@/components/TeamCard';
 import Telestrator from '@/components/Telestrator';
 import LedTicker from '@/components/LedTicker';
 import CommentaryFeed from '@/components/CommentaryFeed';
+import CreatorCredit from '@/components/CreatorCredit';
 import Wordmark from '@/components/Wordmark';
 import BiddingWar from '@/components/BiddingWar';
 import ScrollRail from '@/components/ScrollRail';
@@ -381,6 +382,7 @@ const Landing = () => {
               </nav>
             ))}
           </div>
+          <CreatorCredit className="pb-8 text-[#fbf3e8]/80" />
         </div>
 
         <Wordmark className="px-3 text-[#fbf3e8]" shadowColour="#7a1d24" />
