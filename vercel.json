@@ -13,6 +13,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "campus-league-auction-arena.vercel.app"
+        }
+      ],
+      "destination": "https://cpl.mohammad-rizwan.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
