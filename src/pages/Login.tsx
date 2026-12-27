@@ -8,6 +8,7 @@ import { Loader2, ArrowRight } from 'lucide-react';
 import LedTicker from '@/components/LedTicker';
 import Telestrator from '@/components/Telestrator';
 import BiddingWar from '@/components/BiddingWar';
+import CreatorCredit from '@/components/CreatorCredit';
 
 const BOARD_TILES = [
   { label: 'Tonight', value: 'Live auction night' },
@@ -135,6 +136,7 @@ const Login = () => {
                 </Link>
               </div>
             </div>
+            <CreatorCredit className="mt-5 text-center text-soft" />
           </motion.div>
         </main>
       </div>
